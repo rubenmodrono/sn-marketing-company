@@ -1,0 +1,69 @@
+[
+ {
+  "id": "b1-01",
+  "fecha": "2026-11-06",
+  "hora": "10:00",
+  "tipo": "reel",
+  "video_url": "https://raw.githubusercontent.com/rubenmodrono/noremorse-web/main/media/b1/reel-01.mp4",
+  "caption": "Somos pareja dentro y fuera de la cabina. Esto es b1nary.\nTwo DJs, one mixer, zero arguments (almost).\n¿Quién crees que ha metido este tema? 👇\n\n#djduo #b2b #progressivehouse #melodictechno #technomadrid",
+  "estado": "publicado",
+  "nota": "Aprobado por Rubén el 2026-11-06 (B-3). Primera publicación adelantada a hoy 10:00 por petición de Rubén; la hora de los siguientes la decide Consejeros cada mañana. Publicado 2026-11-06 ~10:20 Madrid vía Windsor (create_video_post) porque vidIQ tenía el acceso IG caducado.",
+  "trigger_id": "trig_018s5pXtfCwqXAvPhnEcaJa8",
+  "media_id": "18111724259340133"
+ },
+ {
+  "id": "b1-02",
+  "fecha": "2026-11-07",
+  "hora": "20:30",
+  "tipo": "reel",
+  "video_url": "https://raw.githubusercontent.com/rubenmodrono/noremorse-web/main/media/b1/reel-02.mp4",
+  "caption": "Uno elige, el otro mezcla. O al revés. Nunca lo tenemos claro.\nCouples that b2b together, stay together.\nEtiqueta a tu pareja de pista 🖤\n\n#djcouple #b2b #progressivehouse #djduo #madridnightlife",
+  "estado": "pendiente",
+  "nota": "Aprobado por Rubén el 2026-11-06 (B-3). Primera publicación adelantada a hoy 10:00 por petición de Rubén; la hora de los siguientes la decide Consejeros cada mañana. Colaboradores @n0r3mors3 y @v3tyalda_bea: invitarlos como colaboradores a mano tras publicar (la API disponible no lo permite).",
+  "trigger_id": "trig_01P3YQ9f88QXC7N8n4WmmYJH"
+ },
+ {
+  "id": "b1-03",
+  "fecha": "2026-11-08",
+  "hora": "20:30",
+  "tipo": "reel",
+  "video_url": "https://raw.githubusercontent.com/rubenmodrono/noremorse-web/main/media/b1/reel-03.mp4",
+  "caption": "Cuando la otra mitad del b2b te guarda el tema para el momento justo.\nPOV: your partner saves the best one for you.\nGuárdalo para tu próxima sesión 🔁\n\n#melodictechno #b2b #djduo #technomadrid #progressivehouse",
+  "estado": "pendiente",
+  "nota": "Aprobado por Rubén el 2026-11-06 (B-3). Primera publicación adelantada a hoy 10:00 por petición de Rubén; la hora de los siguientes la decide Consejeros cada mañana. Colaboradores @n0r3mors3 y @v3tyalda_bea: invitarlos como colaboradores a mano tras publicar (la API disponible no lo permite).",
+  "trigger_id": "trig_01CW7RYYC4ykmUjB3gf79k5f"
+ },
+ {
+  "id": "b1-04",
+  "fecha": "2026-11-09",
+  "hora": "20:30",
+  "tipo": "reel",
+  "video_url": "https://raw.githubusercontent.com/rubenmodrono/noremorse-web/main/media/b1/reel-04.mp4",
+  "caption": "Cuatro manos, un solo groove. Espera a la vuelta.\nFour hands, one groove. Wait for it.\nSíguenos para la sesión completa 🎧\n\n#progressivehouse #djduo #melodictechno #technomadrid #b2bset",
+  "estado": "pendiente",
+  "nota": "Aprobado por Rubén el 2026-11-06 (B-3). Primera publicación adelantada a hoy 10:00 por petición de Rubén; la hora de los siguientes la decide Consejeros cada mañana. Colaboradores @n0r3mors3 y @v3tyalda_bea: invitarlos como colaboradores a mano tras publicar (la API disponible no lo permite).",
+  "trigger_id": "trig_01SfgHxcLGnie2dux1YMFcHE"
+ },
+ {
+  "id": "b1-05",
+  "fecha": "2026-11-10",
+  "hora": "20:30",
+  "tipo": "reel",
+  "video_url": "https://raw.githubusercontent.com/rubenmodrono/noremorse-web/main/media/b1/reel-05.mp4",
+  "caption": "Tres horas de b2b en casa y la energía sigue arriba.\nHour three. Still going.\n¿Hasta qué hora aguantas tú? 👇\n\n#technomadrid #progressivehouse #b2b #djduo #melodictechno",
+  "estado": "pendiente",
+  "nota": "Aprobado por Rubén el 2026-11-06 (B-3). Primera publicación adelantada a hoy 10:00 por petición de Rubén; la hora de los siguientes la decide Consejeros cada mañana. Colaboradores @n0r3mors3 y @v3tyalda_bea: invitarlos como colaboradores a mano tras publicar (la API disponible no lo permite).",
+  "trigger_id": "trig_01VSKqmstifXfL8yxYiwSyPF"
+ },
+ {
+  "id": "b1-06",
+  "fecha": "2026-11-11",
+  "hora": "20:30",
+  "tipo": "reel",
+  "video_url": "https://raw.githubusercontent.com/rubenmodrono/noremorse-web/main/media/b1/reel-06.mp4",
+  "caption": "Pinchar b2b con tu pareja, resumido en 24 segundos.\nB2B with your partner, explained.\nMándaselo a tu pareja de cabina 👀\n\n#djcouple #b2b #djlife #djduo #progressivehouse",
+  "estado": "pendiente",
+  "nota": "Aprobado por Rubén el 2026-11-06 (B-3). Primera publicación adelantada a hoy 10:00 por petición de Rubén; la hora de los siguientes la decide Consejeros cada mañana. Colaboradores @n0r3mors3 y @v3tyalda_bea: invitarlos como colaboradores a mano tras publicar (la API disponible no lo permite).",
+  "trigger_id": "trig_01LtD6k5m8rNJNE1s6Kgourb"
+ }
+]

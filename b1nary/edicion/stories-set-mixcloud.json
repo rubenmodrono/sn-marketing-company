@@ -1,0 +1,66 @@
+[
+ {
+  "id": "set-01",
+  "src": "/mnt/project-files/b1nary/stories/fuentes/set-3535.jpg",
+  "lines": [
+   [
+    "our full set",
+    230
+   ],
+   [
+    "is out.",
+    340
+   ]
+  ],
+  "badge": "b1nary-002 · mixcloud"
+ },
+ {
+  "id": "set-02",
+  "src": "/mnt/project-files/b1nary/stories/fuentes/set-5220.jpg",
+  "lines": [
+   [
+    "3 hours.",
+    230
+   ],
+   [
+    "2 djs. 1 mixer.",
+    340
+   ]
+  ],
+  "badge": "progressive · melodic"
+ },
+ {
+  "id": "set-03",
+  "src": "/mnt/project-files/b1nary/stories/fuentes/set-2560.jpg",
+  "lines": [
+   [
+    "press play.",
+    230
+   ],
+   [
+    "stay for the",
+    340
+   ],
+   [
+    "whole thing.",
+    440
+   ]
+  ],
+  "badge": "link abajo"
+ },
+ {
+  "id": "set-04",
+  "src": "/mnt/project-files/b1nary/stories/fuentes/set-10250.jpg",
+  "lines": [
+   [
+    "listen now",
+    230
+   ],
+   [
+    "b1narymuzikes",
+    340
+   ]
+  ],
+  "badge": "mixcloud.com/b1narymuzikes"
+ }
+]

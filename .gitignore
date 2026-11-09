@@ -1,0 +1,20 @@
+# Medios y archivos pesados: viven en Drive / Mac, no en el repo
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.mp3
+*.aiff
+*.zip
+*.psd
+*.png
+*.jpg
+*.jpeg
+node_modules/
+.DS_Store
+# Secretos
+.env
+*.key
+*.pem
+# Estado operativo (hilos de correo, ids de tarjetas)
+decisiones.json
