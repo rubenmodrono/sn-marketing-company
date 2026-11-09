@@ -44,6 +44,7 @@ Ajustes que los datos justifican (sin cambiar Cabina Roja):
 
 ## Herramienta
 `/mnt/project-files/redes/v2/edicion/render_v3.py` (ffmpeg + Pillow, fuentes en redes/v2/fuentes; render_v2.py queda como versión antigua sin animación). Ejemplo: `demo-reel-cabina-roja.mp4`. Skills de Remotion (remotion:remotion-best-practices; añadidas el 9 nov a petición de Rubén): para animaciones que render_v3.py no da (transiciones, textos en movimiento, capas). Misma identidad Cabina Roja y mismas reglas de montaje (cortes rápidos al compás); se audita igual. Para fotos: edicion/fotos.py.
+Manual del montaje con Remotion (transiciones en el compás, audio continuo, tamaño < 6,3 MB, scripts y lecciones): `redes/v2/edicion/remotion-reels/MANUAL.md`.
 
 ## Checklist de Auditoría (se repite hasta que todo pasa)
 1. ¿Primer fotograma con gancho y el golpe suena ya?

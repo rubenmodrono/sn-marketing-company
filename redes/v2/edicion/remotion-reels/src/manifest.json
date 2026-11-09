@@ -1,0 +1,406 @@
+{
+ "reel1": [
+  {
+   "file": "reel1_0.mp4",
+   "frames": 48,
+   "clip": "IMG_2994",
+   "t0": 1.274,
+   "bpm": 150.75
+  },
+  {
+   "file": "reel1_1.mp4",
+   "frames": 51,
+   "clip": "IMG_3024",
+   "t0": 2.313,
+   "bpm": 142.0
+  },
+  {
+   "file": "reel1_2.mp4",
+   "frames": 29,
+   "clip": "IMG_3032",
+   "t0": 14.245,
+   "bpm": 125.5
+  },
+  {
+   "file": "reel1_3.mp4",
+   "frames": 25,
+   "clip": "IMG_3034",
+   "t0": 1.268,
+   "bpm": 142.0
+  },
+  {
+   "file": "reel1_4.mp4",
+   "frames": 30,
+   "clip": "IMG_3021",
+   "t0": 20.129,
+   "bpm": 118.25
+  },
+  {
+   "file": "reel1_5.mp4",
+   "frames": 24,
+   "clip": "IMG_2994",
+   "t0": 12.02,
+   "bpm": 150.75
+  },
+  {
+   "file": "reel1_6.mp4",
+   "frames": 25,
+   "clip": "IMG_3024",
+   "t0": 17.101,
+   "bpm": 142.0
+  },
+  {
+   "file": "reel1_7.mp4",
+   "frames": 29,
+   "clip": "IMG_3032",
+   "t0": 26.197,
+   "bpm": 125.5
+  },
+  {
+   "file": "reel1_8.mp4",
+   "frames": 25,
+   "clip": "IMG_3034",
+   "t0": 15.211,
+   "bpm": 142.0
+  },
+  {
+   "file": "reel1_9.mp4",
+   "frames": 24,
+   "clip": "IMG_2994",
+   "t0": 22.369,
+   "bpm": 150.75
+  },
+  {
+   "file": "reel1_10.mp4",
+   "frames": 25,
+   "clip": "IMG_3024",
+   "t0": 8.228,
+   "bpm": 142.0
+  }
+ ],
+ "reel2": [
+  {
+   "file": "reel2_0.mp4",
+   "frames": 53,
+   "clip": "IMG_2983",
+   "t0": 6.143,
+   "bpm": 136.75
+  },
+  {
+   "file": "reel2_1.mp4",
+   "frames": 52,
+   "clip": "IMG_2984",
+   "t0": 10.0,
+   "bpm": 138.0
+  },
+  {
+   "file": "reel2_2.mp4",
+   "frames": 26,
+   "clip": "IMG_3009",
+   "t0": 10.228,
+   "bpm": 139.0
+  },
+  {
+   "file": "reel2_3.mp4",
+   "frames": 26,
+   "clip": "IMG_3015",
+   "t0": 8.383,
+   "bpm": 140.0
+  },
+  {
+   "file": "reel2_4.mp4",
+   "frames": 29,
+   "clip": "IMG_3005",
+   "t0": 10.141,
+   "bpm": 124.25
+  },
+  {
+   "file": "reel2_5.mp4",
+   "frames": 26,
+   "clip": "IMG_3007",
+   "t0": 5.028,
+   "bpm": 139.0
+  },
+  {
+   "file": "reel2_6.mp4",
+   "frames": 26,
+   "clip": "IMG_3014",
+   "t0": 1.381,
+   "bpm": 140.5
+  },
+  {
+   "file": "reel2_7.mp4",
+   "frames": 25,
+   "clip": "IMG_2989",
+   "t0": 12.125,
+   "bpm": 143.5
+  },
+  {
+   "file": "reel2_8.mp4",
+   "frames": 26,
+   "clip": "IMG_2988",
+   "t0": 15.171,
+   "bpm": 137.0
+  },
+  {
+   "file": "reel2_9.mp4",
+   "frames": 29,
+   "clip": "IMG_3006",
+   "t0": 5.399,
+   "bpm": 122.25
+  },
+  {
+   "file": "reel2_10.mp4",
+   "frames": 26,
+   "clip": "IMG_3009",
+   "t0": 25.336,
+   "bpm": 139.0
+  },
+  {
+   "file": "reel2_11.mp4",
+   "frames": 26,
+   "clip": "IMG_3015",
+   "t0": 20.383,
+   "bpm": 140.0
+  },
+  {
+   "file": "reel2_12.mp4",
+   "frames": 27,
+   "clip": "IMG_2982",
+   "t0": 20.006,
+   "bpm": 135.5
+  }
+ ],
+ "reel3": [
+  {
+   "file": "reel3_0.mp4",
+   "frames": 53,
+   "clip": "IMG_2988",
+   "t0": 2.032,
+   "bpm": 137.0
+  },
+  {
+   "file": "reel3_1.mp4",
+   "frames": 50,
+   "clip": "IMG_2989",
+   "t0": 4.181,
+   "bpm": 143.5
+  },
+  {
+   "file": "reel3_2.mp4",
+   "frames": 59,
+   "clip": "IMG_3006",
+   "t0": 10.307,
+   "bpm": 122.25
+  },
+  {
+   "file": "reel3_3.mp4",
+   "frames": 24,
+   "clip": "IMG_2994",
+   "t0": 15.204,
+   "bpm": 150.75
+  },
+  {
+   "file": "reel3_4.mp4",
+   "frames": 25,
+   "clip": "IMG_3024",
+   "t0": 22.172,
+   "bpm": 142.0
+  },
+  {
+   "file": "reel3_5.mp4",
+   "frames": 29,
+   "clip": "IMG_3032",
+   "t0": 20.46,
+   "bpm": 125.5
+  },
+  {
+   "file": "reel3_6.mp4",
+   "frames": 25,
+   "clip": "IMG_3034",
+   "t0": 5.07,
+   "bpm": 142.0
+  },
+  {
+   "file": "reel3_7.mp4",
+   "frames": 30,
+   "clip": "IMG_3021",
+   "t0": 30.277,
+   "bpm": 118.25
+  },
+  {
+   "file": "reel3_8.mp4",
+   "frames": 24,
+   "clip": "IMG_2994",
+   "t0": 26.349,
+   "bpm": 150.75
+  }
+ ],
+ "story1": [
+  {
+   "file": "story1_0.mp4",
+   "frames": 53,
+   "clip": "IMG_2985",
+   "t0": 3.077,
+   "bpm": 136.5
+  },
+  {
+   "file": "story1_1.mp4",
+   "frames": 59,
+   "clip": "IMG_3008",
+   "t0": 8.412,
+   "bpm": 121.25
+  },
+  {
+   "file": "story1_2.mp4",
+   "frames": 53,
+   "clip": "IMG_2990",
+   "t0": 4.412,
+   "bpm": 136.0
+  },
+  {
+   "file": "story1_3.mp4",
+   "frames": 52,
+   "clip": "IMG_3017",
+   "t0": 12.152,
+   "bpm": 138.25
+  },
+  {
+   "file": "story1_4.mp4",
+   "frames": 53,
+   "clip": "IMG_2982",
+   "t0": 4.065,
+   "bpm": 135.5
+  },
+  {
+   "file": "story1_5.mp4",
+   "frames": 53,
+   "clip": "IMG_2995",
+   "t0": 15.348,
+   "bpm": 137.0
+  },
+  {
+   "file": "story1_6.mp4",
+   "frames": 52,
+   "clip": "IMG_3007",
+   "t0": 16.251,
+   "bpm": 139.0
+  },
+  {
+   "file": "story1_7.mp4",
+   "frames": 52,
+   "clip": "IMG_3009",
+   "t0": 4.185,
+   "bpm": 139.0
+  }
+ ],
+ "story2": [
+  {
+   "file": "story2_0.mp4",
+   "frames": 53,
+   "clip": "IMG_3025",
+   "t0": 5.333,
+   "bpm": 135.0
+  },
+  {
+   "file": "story2_1.mp4",
+   "frames": 51,
+   "clip": "IMG_3033",
+   "t0": 10.159,
+   "bpm": 141.75
+  },
+  {
+   "file": "story2_2.mp4",
+   "frames": 51,
+   "clip": "IMG_3033",
+   "t0": 38.095,
+   "bpm": 141.75
+  },
+  {
+   "file": "story2_3.mp4",
+   "frames": 53,
+   "clip": "IMG_3025",
+   "t0": 18.222,
+   "bpm": 135.0
+  },
+  {
+   "file": "story2_4.mp4",
+   "frames": 51,
+   "clip": "IMG_3033",
+   "t0": 25.397,
+   "bpm": 141.75
+  },
+  {
+   "file": "story2_5.mp4",
+   "frames": 53,
+   "clip": "IMG_3025",
+   "t0": 12.0,
+   "bpm": 135.0
+  },
+  {
+   "file": "story2_6.mp4",
+   "frames": 51,
+   "clip": "IMG_3033",
+   "t0": 3.386,
+   "bpm": 141.75
+  },
+  {
+   "file": "story2_7.mp4",
+   "frames": 53,
+   "clip": "IMG_3025",
+   "t0": 28.0,
+   "bpm": 135.0
+  }
+ ],
+ "story3": [
+  {
+   "file": "story3_0.mp4",
+   "frames": 57,
+   "clip": "IMG_3032",
+   "t0": 6.117,
+   "bpm": 125.5
+  },
+  {
+   "file": "story3_1.mp4",
+   "frames": 51,
+   "clip": "IMG_2986",
+   "t0": 1.279,
+   "bpm": 140.75
+  },
+  {
+   "file": "story3_2.mp4",
+   "frames": 53,
+   "clip": "IMG_2995",
+   "t0": 25.421,
+   "bpm": 137.0
+  },
+  {
+   "file": "story3_3.mp4",
+   "frames": 51,
+   "clip": "IMG_3024",
+   "t0": 11.186,
+   "bpm": 142.0
+  },
+  {
+   "file": "story3_4.mp4",
+   "frames": 53,
+   "clip": "IMG_2988",
+   "t0": 6.411,
+   "bpm": 137.0
+  },
+  {
+   "file": "story3_5.mp4",
+   "frames": 59,
+   "clip": "IMG_3006",
+   "t0": 18.16,
+   "bpm": 122.25
+  },
+  {
+   "file": "story3_6.mp4",
+   "frames": 58,
+   "clip": "IMG_3005",
+   "t0": 20.282,
+   "bpm": 124.25
+  }
+ ]
+}
